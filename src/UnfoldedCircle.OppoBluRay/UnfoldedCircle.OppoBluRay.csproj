@@ -58,13 +58,13 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Meziantou.Analyzer" Version="3.0.324">
+        <PackageReference Include="Meziantou.Analyzer" Version="3.0.355">
           <PrivateAssets>all</PrivateAssets>
           <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
         </PackageReference>
-        <PackageReference Include="Microsoft.DotNet.ILCompiler" Version="11.0.0" />
+        <PackageReference Include="Microsoft.DotNet.ILCompiler" Version="11.0.1" />
         <PackageReference Include="NetEscapades.EnumGenerators.Interceptors" Version="1.0.0-beta21" />
-        <PackageReference Include="Theodicean.UnfoldedCircle.Server" Version="0.0.20" />
+        <PackageReference Include="Theodicean.UnfoldedCircle.Server" Version="0.0.21" />
     </ItemGroup>
 
 </Project>
